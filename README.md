@@ -1,5 +1,5 @@
 <a href="https://github.com/VoltAgent/voltagent">
-     <img width="1500" alt="official-design-md" src="https://cdn.voltagent.dev/awesome-repo/official-logo.png" />
+     <img width="1500" height="500" alt="Official DESIGN.md by VoltAgent" src="assets/cover.png" />
 </a>
 
 
